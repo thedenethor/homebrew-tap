@@ -1,10 +1,11 @@
 class Arj < Formula
   desc "Open-source ARJ archiver (macOS Apple Silicon port)"
   homepage "https://github.com/thedenethor/arj"
-  url "https://github.com/thedenethor/arj/archive/refs/tags/v3.10.22-macos1.tar.gz"
+  url "https://github.com/thedenethor/arj/archive/refs/tags/v3.10.22-macos2.tar.gz"
   version "3.10.22"
-  sha256 "da822cc3e440f06e54c8938e13309fddb52f106a9fd75fda7a6409b16edfbfb8"
+  sha256 "f4b29b7776212a47b8dd0a9b2ab8e701c44b7e43e5f06f8d2f63320b8f9a2cee"
   license "GPL-2.0-or-later"
+  revision 1
 
   depends_on "autoconf" => :build
 
